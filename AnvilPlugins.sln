@@ -35,6 +35,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PCTimers", "PCTimers\PCTime
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DMUtils", "DMUtils\DMUtils.csproj", "{CF2F3E41-07F1-4AAD-A0DB-4BA548C92E41}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RollSystem", "RollSystem\RollSystem.csproj", "{A1F4B8E2-3C5D-4E7A-9B12-6D8E4F2A1C30}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RollSystem.Tests", "RollSystem.Tests\RollSystem.Tests.csproj", "{B2E5C9F3-4D6E-4F8B-8C23-7E9F5A3B2D41}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		PluginsOnly|x64 = PluginsOnly|x64
@@ -99,6 +103,13 @@ Global
 		{CF2F3E41-07F1-4AAD-A0DB-4BA548C92E41}.PluginsOnly|x64.Build.0 = PluginsOnly|x64
 		{CF2F3E41-07F1-4AAD-A0DB-4BA548C92E41}.All|x64.ActiveCfg = All|x64
 		{CF2F3E41-07F1-4AAD-A0DB-4BA548C92E41}.All|x64.Build.0 = All|x64
+		{A1F4B8E2-3C5D-4E7A-9B12-6D8E4F2A1C30}.PluginsOnly|x64.ActiveCfg = PluginsOnly|x64
+		{A1F4B8E2-3C5D-4E7A-9B12-6D8E4F2A1C30}.PluginsOnly|x64.Build.0 = PluginsOnly|x64
+		{A1F4B8E2-3C5D-4E7A-9B12-6D8E4F2A1C30}.All|x64.ActiveCfg = All|x64
+		{A1F4B8E2-3C5D-4E7A-9B12-6D8E4F2A1C30}.All|x64.Build.0 = All|x64
+		{B2E5C9F3-4D6E-4F8B-8C23-7E9F5A3B2D41}.PluginsOnly|x64.ActiveCfg = PluginsOnly|x64
+		{B2E5C9F3-4D6E-4F8B-8C23-7E9F5A3B2D41}.All|x64.ActiveCfg = All|x64
+		{B2E5C9F3-4D6E-4F8B-8C23-7E9F5A3B2D41}.All|x64.Build.0 = All|x64
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
